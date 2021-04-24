@@ -31,8 +31,8 @@ be used by administrators or members authorized by administrators.*
 
 ### Gaming Utilities
 
-* codenames
-* grid
+* [[codenames|Codenames]]
+* [[grid|Grid]]
 
 ### Luck-Based Commands
 
