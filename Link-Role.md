@@ -9,3 +9,6 @@ allowed to post links. If they attempt to do so, the post will be
 deleted, the incident will be logged, and the user will be DMed.
 
 Using `!assignlinkrole` with no argument disables this behavior.
+
+This command is only usable by members with the "Administrator"
+permission on the server.

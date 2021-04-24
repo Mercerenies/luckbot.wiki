@@ -14,9 +14,9 @@ is open source so you're free to host it yourself.
 ### Administrative
 
 * [[assignlinkrole|Link-Role]]
-* playing
-* timezone
-* whois
+* [[playing|Playing]]
+* [[timezone|Timezone]]
+* [[whois|Who-Is]]
 
 ### Discord Fun
 
