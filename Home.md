@@ -11,19 +11,23 @@ is open source so you're free to host it yourself.
 
 ## All Commands
 
+*Note: Commands with (!!) at the end can only be used by members with
+the "Administrator" permission. Commands with (!) at the end can only
+be used by administrators or members authorized by administrators.*
+
 ### Administrative
 
-* [[assignlinkrole|Link-Role]]
-* [[playing|Playing]]
+* [[assignlinkrole|Link-Role]] (!!)
+* [[playing|Playing]] (!!)
 * [[timezone|Timezone]]
 * [[whois|Who-Is]]
 
 ### Discord Fun
 
-* ducksay
-* genchar
-* genitem
-* votes
+* [[ducksay|Duck-Say]]
+* [[genchar|Gen-Character]]
+* [[genitem|Gen-Item]]
+* [[votes|Votes]]
 
 ### Gaming Utilities
 
