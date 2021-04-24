@@ -42,8 +42,21 @@ be used by administrators or members authorized by administrators.*
 
 ### Role Management
 
-* role
+*Note: Aside from `role manage`, all of these commands can only be
+applied to managed roles. To set up a role as managed, ask a server
+administrator to invoke `role manage` on it.*
+
+* [[role manage|Role-Manage]] (!!)
+* [[role unmanage|Role-Unmanage]] (!!)
+* [[role owner add|Role-Owner-Add]] (!)
+* [[role owner remove|Role-Owner-Remove]] (!)
+* [[role owner list|Role-Owner-List]]
+* [[role add|Role-Add]] (!)
+* [[role remove|Role-Remove]] (!)
+* [[role voluntary|Role-Voluntary]] (!)
+* [[role volunteer|Role-Volunteer]]
+* [[role unvolunteer|Role-Unvolunteer]]
 
 ### Miscellaneous
 
-* help
+* [[help|Help]]
