@@ -36,9 +36,9 @@ be used by administrators or members authorized by administrators.*
 
 ### Luck-Based Commands
 
-* choose
-* roll
-* volunteer
+* [[choose|Choose]]
+* [[roll|Roll]]
+* [[volunteer|Volunteer]]
 
 ### Role Management
 
