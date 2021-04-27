@@ -57,6 +57,37 @@ administrator to invoke `role manage` on it.*
 * [[role volunteer|Role-Volunteer]]
 * [[role unvolunteer|Role-Unvolunteer]]
 
+### Deck Management
+
+A deck consists of a draw pile and a discard pile. Players may draw
+cards from the draw pile, which are displayed and then deposited into
+the discard pile. A deck can be configured to automatically reshuffle
+the discard pile if the draw pile is exhausted (`!deck autoreplenish
+<deck> true`).
+
+* [[deck new|Deck-New]] (!!)
+* [[deck delete|Deck-Delete]] (!!)
+* [[deck list|Deck-List]] (!!)
+* [[deck setlimit|Deck-Set-Limit]] (!!)
+* [[deck show|Deck-Show]] (!)
+* [[deck shuffle|Deck-Shuffle]] (!)
+* [[deck replenish|Deck-Replenish]] (!)
+* [[deck autoreplenish|Deck-Autoreplenish]] (!)
+* [[deck freedeal|Deck-Free-Deal]] (!)
+* [[deck template load|Deck-Template-Load]] (!)
+* [[deck template list|Deck-Template-List]]
+* [[deck add|Deck-Add]] (!)
+* [[deck addmany|Deck-Add-Many]] (!)
+* [[deck remove|Deck-Remove]] (!)
+* [[deck removeall|Deck-Remove-All]] (!)
+* [[deck clear|Deck-Clear]] (!)
+* [[deck draw|Deck-Draw]]
+* [[deck deal|Deck-Deal]]
+* [[deck count|Deck-Count]]
+* [[deck owner add|Deck-Owner-Add]] (!)
+* [[deck owner remove|Deck-Owner-Remove]] (!)
+* [[deck owner list|Deck-Owner-List]]
+
 ### Miscellaneous
 
 * [[help|Help]]
