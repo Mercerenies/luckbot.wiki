@@ -83,6 +83,7 @@ the discard pile if the draw pile is exhausted (`!deck autoreplenish
 * [[deck clear|Deck-Clear]] (!)
 * [[deck draw|Deck-Draw]]
 * [[deck deal|Deck-Deal]]
+* [[deck peek|Deck-Peek]]
 * [[deck count|Deck-Count]]
 * [[deck owner add|Deck-Owner-Add]] (!)
 * [[deck owner remove|Deck-Owner-Remove]] (!)
