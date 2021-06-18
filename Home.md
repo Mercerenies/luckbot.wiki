@@ -33,6 +33,7 @@ be used by administrators or members authorized by administrators.*
 
 * [[codenames|Codenames]]
 * [[grid|Grid]]
+* [[spyfall|Spyfall]]
 
 ### Luck-Based Commands
 
