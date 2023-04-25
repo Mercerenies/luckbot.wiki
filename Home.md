@@ -32,6 +32,7 @@ be used by administrators or members authorized by administrators.*
 ### Gaming Utilities
 
 * [[codenames|Codenames]]
+* [[firstcontact|First-Contact]]
 * [[grid|Grid]]
 * [[spyfall|Spyfall]]
 
