@@ -48,6 +48,13 @@ indicate a two-sided die whose faces are positive and negative one, so
 Rolls three dice, each of which produces `-1` or `1` as a result, and
 sums the values.
 
+Additionally, there are several named dice, which work like ordinary
+numerical dice but have images associated with them. A full list of
+the named dice available can be acquired with `!listdice`.
+
+    !roll d6_basic
+    !roll d8_fireglow
+
 Likewise, we may have a choice die, which chooses between several
 string arguments. Choice dice are written as `Nd[A,B,C]`, where `N` is
 the number of dice and `A`, `B`, `C` are the options to show on the

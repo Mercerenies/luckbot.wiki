@@ -40,6 +40,7 @@ be used by administrators or members authorized by administrators.*
 
 * [[choose|Choose]]
 * [[roll|Roll]]
+* [[listdice|List-Dice]]
 * [[volunteer|Volunteer]]
 
 ### Role Management
